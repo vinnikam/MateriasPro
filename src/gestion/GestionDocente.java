@@ -13,11 +13,14 @@ public class GestionDocente implements Utilidates {
         return true;
     }
     public void listar(){
-        for (int i = 0; i < this.docentes.size(); i++) {
-            System.out.println();
-        }
+        System.out.println("Lista de docentes");
+        System.out.println("\tCedula \tnombre\tApellido\tcorreo");
+        for(Docente docente: this.docentes){
+           System.out.println(docente);
+       }
     }
     public boolean almacenar(Object objeto){
+
         return false;
     }
 }

@@ -13,35 +13,40 @@ public class Docente {
         materias = new ArrayList<>();
     }
 
-    public String modificarNombre() {
+    public String obtenerNombre() {
         return nombre;
     }
 
-    public void obtenerNombre(String nombre) {
+    public void modificarNombre(String nombre) {
         this.nombre = nombre;
     }
 
-    public String modificarApellido() {
+    public String obtenerApellido() {
         return apellido;
     }
 
-    public void obtenerApellido(String apellido) {
+    public void modificarApellido(String apellido) {
         this.apellido = apellido;
     }
 
-    public long modificarCedula() {
+    public long obtenerCedula() {
         return cedula;
     }
 
-    public void obtenerCedula(long cedula) {
+    public void modificarCedula(long cedula) {
         this.cedula = cedula;
     }
 
-    public String modificarCorreo() {
+    public String obtenerCorreo() {
         return correo;
     }
 
-    public void obtenerCorreo(String correo) {
+    public void modificarCorreo(String correo) {
         this.correo = correo;
+    }
+
+    @Override
+    public String toString() {
+        return "\t"+this.cedula+" \t"+ this.nombre +" \t"+this.apellido+" \t"+this.correo;
     }
 }
