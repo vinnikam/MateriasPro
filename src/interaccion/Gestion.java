@@ -2,12 +2,14 @@ package interaccion;
 
 import dto.Docente;
 import gestion.GestionDocente;
+import gestion.GestionDocenteDB;
 
 import java.util.Locale;
 import java.util.Scanner;
 
 public class Gestion {
     GestionDocente gestionDocente = new GestionDocente();
+    GestionDocenteDB gestionDocenteDB = new GestionDocenteDB();
 
 
     public void iniciar() {
@@ -17,10 +19,12 @@ public class Gestion {
         do {
 
             System.out.println("\n--- MENÚ PRINCIPAL ---");
-            System.out.println("1. Crear Docente");
-            System.out.println("2. Listar los docentes");
+            System.out.println("1. Crear Docente en Archivo");
+            System.out.println("2. Listar los docentes en Archivo");
             System.out.println("3. Crear Materias");
             System.out.println("4. Listar las materias");
+            System.out.println("5. Crear Docente en Base datos - H2");
+            System.out.println("6. Listar los docentes de Base datos - H2");
             System.out.println("9. Salir");
             System.out.print("Selecciona una opcion: ");
             opcion = this.leerNumero();
@@ -38,6 +42,13 @@ public class Gestion {
                     break;
                 case 4:
                     System.out.println("Pendiente Listado materias");
+                    break;
+                case 5:
+                    docente = this.leerDocente();
+                    gestionDocenteDB.adicionar(docente);
+                    break;
+                case 6:
+                    gestionDocenteDB.listar();
                     break;
                 case 9:
                     System.out.println("Saliendo de la aplicación...");

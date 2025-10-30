@@ -3,7 +3,7 @@ package gestion;
 import dto.Docente;
 import dto.Materia;
 import lombok.AllArgsConstructor;
-import lombok.NoArgsConstructor;
+import operaciones.OperacionesDocente;
 import persistencia.AlmacenaArchivos;
 
 
@@ -12,9 +12,10 @@ import java.util.ArrayList;
 import java.util.List;
 
 @AllArgsConstructor
-public class GestionDocente implements Serializable {
+public class GestionDocente implements Serializable, OperacionesDocente {
     private final String ARCHIVO_DOCENTE = "docentes.dat";
     private ArrayList<Docente> docentes;
+
 
     public GestionDocente() {
         this.docentes = this.recuperar();
@@ -23,16 +24,19 @@ public class GestionDocente implements Serializable {
         }
     }
 
+    @Override
     public boolean adicionar(Docente docente){
         docentes.add(docente);
         this.almacenar();
         return true;
     }
+    @Override
     public boolean adicionar(Docente docente, List<Materia> materias){
         docentes.add(docente);
 
         return true;
     }
+    @Override
     public void listar(){
         System.out.println("Lista de docentes");
         System.out.println("\tCedula \tnombre\tApellido\tcorreo");
@@ -40,7 +44,7 @@ public class GestionDocente implements Serializable {
            System.out.println(docente);
        }
     }
-    public boolean almacenar(){
+    private boolean almacenar(){
         AlmacenaArchivos utilidadArchivos = new AlmacenaArchivos(ARCHIVO_DOCENTE);
         return utilidadArchivos.almacenar(this.docentes);
     }

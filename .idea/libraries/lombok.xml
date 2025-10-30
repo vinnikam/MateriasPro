@@ -2,6 +2,7 @@
   <library name="lombok">
     <CLASSES>
       <root url="jar://$PROJECT_DIR$/src/librerias/lombok.jar!/" />
+      <root url="jar://$PROJECT_DIR$/src/librerias/h2-2.4.240.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />
