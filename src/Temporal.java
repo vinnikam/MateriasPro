@@ -9,6 +9,7 @@ public class Temporal {
         System.out.println(arr1[0]);
         System.out.println(arr1[2]);
         arr1[0] = "XXX";
+/*
 
         Materia lasMaterias[] = new Materia[10];
         lasMaterias[0] = new Materia();
@@ -17,6 +18,7 @@ public class Temporal {
         ArrayList<Materia> lasMat = new ArrayList();
         lasMat.add(new Materia());
         lasMat.remove(new Materia());
+*/
 
 
     }

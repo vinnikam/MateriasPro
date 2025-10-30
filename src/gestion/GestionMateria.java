@@ -1,9 +1,8 @@
 package gestion;
 
 import dto.Materia;
-import util.Utilidates;
 
-public class GestionMateria implements Utilidates {
+public class GestionMateria {
     public boolean adiciona(Materia materia){
         return true;
     }

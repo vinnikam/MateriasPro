@@ -8,32 +8,57 @@ import java.util.Scanner;
 
 public class Gestion {
     GestionDocente gestionDocente = new GestionDocente();
+
+
     public void iniciar() {
         // leer 1 docente
-        String opcion = "";
+        int opcion = 0;
 
         do {
-            Docente docente = this.leerDocente();
-            gestionDocente.adicionar(docente);
-            int a = 0;
-            gestionDocente.listar();
 
-            opcion = this.leer("¿Continuar? (S/N): ");
+            System.out.println("\n--- MENÚ PRINCIPAL ---");
+            System.out.println("1. Crear Docente");
+            System.out.println("2. Listar los docentes");
+            System.out.println("3. Crear Materias");
+            System.out.println("4. Listar las materias");
+            System.out.println("9. Salir");
+            System.out.print("Selecciona una opcion: ");
+            opcion = this.leerNumero();
 
-        } while (opcion.toUpperCase().equals("S"));
+            switch (opcion) {
+                case 1:
+                    Docente docente = this.leerDocente();
+                    gestionDocente.adicionar(docente);
+                    break;
+                case 2:
+                    gestionDocente.listar();
+                    break;
+                case 3:
+                    System.out.println("Pendiente materias");
+                    break;
+                case 4:
+                    System.out.println("Pendiente Listado materias");
+                    break;
+                case 9:
+                    System.out.println("Saliendo de la aplicación...");
+                    break;
+                default:
+                    System.out.println("Opción no válida. Intente de nuevo.");
+            }
+        } while (opcion != 9);
 
     }
 
     private Docente leerDocente() {
         Docente docente= new Docente();
         String nombre = leer("Digite nombre ");
-        docente.modificarNombre(nombre);
+        docente.setNombre (nombre);
 
-        docente.modificarApellido(leer("Digite apellido "));
+        docente.setApellido(leer("Digite apellido "));
 
-        docente.modificarCedula(Long.parseLong(leer("Digite cedula ")));
+        docente.setCedula(Long.parseLong(leer("Digite cedula ")));
 
-        docente.modificarCorreo(leer("Digite correo "));
+        docente.setCorreo(leer("Digite correo "));
         return docente;
     }
 
@@ -41,6 +66,16 @@ public class Gestion {
         Scanner sc = new Scanner(System.in);
         System.out.print(mensaje+" : ");
         return sc.nextLine();
+
+    }
+    public int leerNumero(){
+        Scanner sc = new Scanner(System.in);
+
+        while (!sc.hasNextInt()) {
+            System.out.println("Por favor, ingrese un número.");
+            sc.next();
+        }
+        return sc.nextInt();
 
     }
 }

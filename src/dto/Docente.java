@@ -1,8 +1,19 @@
 package dto;
 
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Getter;
+import lombok.Setter;
+
+import java.io.Serializable;
 import java.util.ArrayList;
 
-public class Docente {
+@Getter
+@Setter
+@Builder
+@AllArgsConstructor
+
+public class Docente implements Serializable {
     private String nombre;
     private String apellido;
     private long cedula;
@@ -13,37 +24,6 @@ public class Docente {
         materias = new ArrayList<>();
     }
 
-    public String obtenerNombre() {
-        return nombre;
-    }
-
-    public void modificarNombre(String nombre) {
-        this.nombre = nombre;
-    }
-
-    public String obtenerApellido() {
-        return apellido;
-    }
-
-    public void modificarApellido(String apellido) {
-        this.apellido = apellido;
-    }
-
-    public long obtenerCedula() {
-        return cedula;
-    }
-
-    public void modificarCedula(long cedula) {
-        this.cedula = cedula;
-    }
-
-    public String obtenerCorreo() {
-        return correo;
-    }
-
-    public void modificarCorreo(String correo) {
-        this.correo = correo;
-    }
 
     @Override
     public String toString() {

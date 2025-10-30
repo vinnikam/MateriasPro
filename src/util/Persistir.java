@@ -1,5 +1,6 @@
 package util;
 
-public interface Utilidates {
+public interface Persistir {
     public boolean almacenar(Object objeto);
+    public Object recuperar();
 }
