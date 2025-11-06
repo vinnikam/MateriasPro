@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="h2-2.4.240">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/src/librerias/h2-2.4.240.jar!/" />
+      <root url="jar://$PROJECT_DIR$/src/librerias/lombok.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

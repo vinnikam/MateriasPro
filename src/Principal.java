@@ -1,9 +1,9 @@
-import interaccion.Gestion;
+import interaccion.GestionConsola;
 
 public class Principal {
     public static void main(String[] args) {
         System.out.println("Inicio programa");
-        Gestion gestion = new Gestion();
+        GestionConsola gestion = new GestionConsola();
         gestion.iniciar();
     }
 }
