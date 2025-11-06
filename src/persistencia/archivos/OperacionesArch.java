@@ -1,6 +1,6 @@
-package persistencia;
+package persistencia.archivos;
 
-public interface Persistir {
+public interface OperacionesArch {
     public boolean almacenar(Object objeto);
     public Object recuperar();
 }

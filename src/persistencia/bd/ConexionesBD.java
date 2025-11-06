@@ -1,4 +1,4 @@
-package persistencia;
+package persistencia.bd;
 
 import java.sql.Connection;
 import java.sql.DriverManager;

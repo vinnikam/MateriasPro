@@ -1,13 +1,13 @@
 package interaccion;
 
 import dto.Docente;
-import gestion.GestionDocente;
+import gestion.GestionDocenteArchivos;
 import gestion.GestionDocenteDB;
 
 import java.util.Scanner;
 
 public class GestionConsola {
-    private GestionDocente gestionDocente = new GestionDocente();
+    private GestionDocenteArchivos gestionDocente = new GestionDocenteArchivos();
     private GestionDocenteDB gestionDocenteBD = new GestionDocenteDB();
 
 

@@ -1,8 +1,8 @@
-package persistencia;
+package persistencia.archivos;
 
 import java.io.*;
 
-public class AlmacenaArchivos implements Persistir {
+public class AlmacenaArchivos implements OperacionesArch {
 
 
     private final String rutaArchivo;

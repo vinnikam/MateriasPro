@@ -1,16 +1,15 @@
 package gestion;
 
 import dto.Docente;
-import persistencia.AlmacenaArchivos;
-import util.Utilidates;
+import persistencia.archivos.AlmacenaArchivos;
 
 import java.util.ArrayList;
 
 
-public class GestionDocente  {
+public class GestionDocenteArchivos  {
     private ArrayList<Docente> docentes = new ArrayList<>();
 
-    public GestionDocente(){
+    public GestionDocenteArchivos(){
         this.recuperar();
         if (this.docentes == null){
             docentes = new ArrayList<>();
